@@ -1002,7 +1002,7 @@
                                     <div class="card-tools">
                                         <span title="3 New Messages" class="badge badge-primary">3</span>
                                         <button type="button" class="btn btn-tool" data-card-widget="collapse">
-                                            <i class="fas fa-minus"></i>
+                                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><path stroke-linecap="round" stroke-linejoin="round" d="M20 12H4"/></svg>
                                         </button>
                                         <button type="button" class="btn btn-tool" title="Contacts"
                                             data-widget="chat-pane-toggle">
@@ -1257,7 +1257,7 @@
                                                 mins</small>
                                             <!-- General tools such as edit or delete-->
                                             <div class="tools">
-                                                <i class="fas fa-edit"></i>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block;vertical-align:-2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
                                                 <i class="fas fa-trash-o"></i>
                                             </div>
                                         </li>
@@ -1275,7 +1275,7 @@
                                             <small class="badge badge-info"><i class="far fa-clock"></i> 4
                                                 hours</small>
                                             <div class="tools">
-                                                <i class="fas fa-edit"></i>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block;vertical-align:-2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
                                                 <i class="fas fa-trash-o"></i>
                                             </div>
                                         </li>
@@ -1293,7 +1293,7 @@
                                             <small class="badge badge-warning"><i class="far fa-clock"></i> 1
                                                 day</small>
                                             <div class="tools">
-                                                <i class="fas fa-edit"></i>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block;vertical-align:-2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
                                                 <i class="fas fa-trash-o"></i>
                                             </div>
                                         </li>
@@ -1311,7 +1311,7 @@
                                             <small class="badge badge-success"><i class="far fa-clock"></i> 3
                                                 days</small>
                                             <div class="tools">
-                                                <i class="fas fa-edit"></i>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block;vertical-align:-2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
                                                 <i class="fas fa-trash-o"></i>
                                             </div>
                                         </li>
@@ -1329,7 +1329,7 @@
                                             <small class="badge badge-primary"><i class="far fa-clock"></i> 1
                                                 week</small>
                                             <div class="tools">
-                                                <i class="fas fa-edit"></i>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block;vertical-align:-2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
                                                 <i class="fas fa-trash-o"></i>
                                             </div>
                                         </li>
@@ -1347,7 +1347,7 @@
                                             <small class="badge badge-secondary"><i class="far fa-clock"></i> 1
                                                 month</small>
                                             <div class="tools">
-                                                <i class="fas fa-edit"></i>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block;vertical-align:-2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
                                                 <i class="fas fa-trash-o"></i>
                                             </div>
                                         </li>
@@ -1380,7 +1380,7 @@
                                         </button>
                                         <button type="button" class="btn btn-primary btn-sm"
                                             data-card-widget="collapse" title="Collapse">
-                                            <i class="fas fa-minus"></i>
+                                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><path stroke-linecap="round" stroke-linejoin="round" d="M20 12H4"/></svg>
                                         </button>
                                     </div>
                                     <!-- /.card-tools -->
@@ -1423,7 +1423,7 @@
                                     <div class="card-tools">
                                         <button type="button" class="btn bg-info btn-sm"
                                             data-card-widget="collapse">
-                                            <i class="fas fa-minus"></i>
+                                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><path stroke-linecap="round" stroke-linejoin="round" d="M20 12H4"/></svg>
                                         </button>
                                         <button type="button" class="btn bg-info btn-sm" data-card-widget="remove">
                                             <i class="fas fa-times"></i>
@@ -1490,7 +1490,7 @@
                                         </div>
                                         <button type="button" class="btn btn-success btn-sm"
                                             data-card-widget="collapse">
-                                            <i class="fas fa-minus"></i>
+                                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block;vertical-align:-2px;margin-right:4px;"><path stroke-linecap="round" stroke-linejoin="round" d="M20 12H4"/></svg>
                                         </button>
                                         <button type="button" class="btn btn-success btn-sm"
                                             data-card-widget="remove">

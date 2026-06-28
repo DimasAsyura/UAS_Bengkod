@@ -408,11 +408,39 @@
       font-weight: 500 !important;
     }
 
+    .small-box .icon > svg {
+      position: absolute;
+      right: 15px;
+      top: 15px;
+      transition: transform .3s linear;
+      width: 70px;
+      height: 70px;
+      color: rgba(0,0,0,0.15);
+    }
+    
+    .small-box:hover .icon > svg {
+      transform: scale(1.1);
+    }
+
     .small-box-footer {
       background: rgba(0,0,0,0.1) !important;
       font-size: 12px !important;
       font-weight: 600 !important;
+      display: block;
+      text-align: center;
+      padding: 3px 0;
+      color: #fff !important;
+      text-decoration: none !important;
     }
+
+    .small-box-footer svg {
+      width: 14px;
+      height: 14px;
+      vertical-align: middle;
+      margin-left: 4px;
+      margin-top: -2px;
+    }
+
 
     /* =============================================
        TABLES

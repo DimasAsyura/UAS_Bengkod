@@ -64,6 +64,19 @@ class PasienController extends Controller
     }
 
     /**
+     * Tampilkan halaman riwayat pemeriksaan pasien
+     */
+    public function riwayatPeriksa()
+    {
+        $periksa = Periksa::with(['jadwal.dokter.user', 'jadwal.dokter.poli'])
+            ->where('id_pasien', Auth::id())
+            ->orderByDesc('created_at')
+            ->get();
+
+        return view('pasien.riwayat', compact('periksa'));
+    }
+
+    /**
      * Simpan pendaftaran pemeriksaan baru oleh pasien
      */
     public function storePeriksa(Request $request)
